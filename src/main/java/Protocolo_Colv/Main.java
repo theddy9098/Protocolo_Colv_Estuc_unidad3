@@ -17,9 +17,27 @@ public class Main {
         System.out.println("\n");
         list.removeFirst();
         list.printList();
-        System.out.println("\n");
         list.removeLast();
         list.printList();
         System.out.println("El numero en la pocicion 1:"+list.get(1));
+
+        System.out.println("Lista doble");
+        DoublyLinkedList<Integer> list2 = new DoublyLinkedList<>();
+        list2.addFirst(1);
+        list2.addLast(2);
+        list2.addLast(3);
+        list2.addLast(4);
+        list2.addLast(7);
+        list2.addLast(8);
+        list2.addLast(9);
+        list2.addLast(5);
+        list2.printForward();
+        list2.printBackward();
+        System.out.println("\n");
+        list2.removeFirst();
+        list2.printForward();
+
+        list2.removeLast();
+        list2.printForward();
     }
 }
