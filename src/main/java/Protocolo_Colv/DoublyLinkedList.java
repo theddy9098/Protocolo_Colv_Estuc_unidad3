@@ -94,4 +94,7 @@ public class DoublyLinkedList <T>{
         }
         System.out.println("null");
     }
+    public Node<T> getHead() {
+        return head;
+    }
 }
